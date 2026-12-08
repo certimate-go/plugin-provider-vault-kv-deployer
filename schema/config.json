@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "vault-kv",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "mount",
+        "valueType": "text",
+        "required": true,
+        "default": "secret",
+        "labelKey": "plugin.vault-kv.deploy.mount.label"
+      },
+      {
+        "name": "kvVersion",
+        "valueType": "select",
+        "default": "2",
+        "options": [
+          {
+            "value": "1",
+            "labelKey": "plugin.vault-kv.deploy.kvVersion.1"
+          },
+          {
+            "value": "2",
+            "labelKey": "plugin.vault-kv.deploy.kvVersion.2"
+          }
+        ],
+        "labelKey": "plugin.vault-kv.deploy.kvVersion.label"
+      },
+      {
+        "name": "prefix",
+        "valueType": "text",
+        "labelKey": "plugin.vault-kv.deploy.prefix.label"
+      },
+      {
+        "name": "domain",
+        "valueType": "text",
+        "labelKey": "plugin.vault-kv.deploy.domain.label"
+      },
+      {
+        "name": "fabioMode",
+        "valueType": "switch",
+        "default": false,
+        "labelKey": "plugin.vault-kv.deploy.fabioMode.label"
+      },
+      {
+        "name": "renewToken",
+        "valueType": "switch",
+        "default": false,
+        "labelKey": "plugin.vault-kv.deploy.renewToken.label"
+      },
+      {
+        "name": "legacyChain",
+        "valueType": "switch",
+        "default": false,
+        "labelKey": "plugin.vault-kv.deploy.legacyChain.label"
+      }
+    ]
+  }
+}

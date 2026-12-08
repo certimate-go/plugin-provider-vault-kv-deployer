@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "vault-kv",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "inputType": "url",
+        "required": true,
+        "labelKey": "plugin.vault-kv.access.serverUrl.label"
+      },
+      {
+        "name": "token",
+        "valueType": "secret",
+        "required": true,
+        "secret": true,
+        "labelKey": "plugin.vault-kv.access.token.label"
+      },
+      {
+        "name": "namespace",
+        "valueType": "text",
+        "labelKey": "plugin.vault-kv.access.namespace.label"
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "default": false,
+        "labelKey": "plugin.vault-kv.access.allowInsecureConnections.label"
+      }
+    ]
+  }
+}
