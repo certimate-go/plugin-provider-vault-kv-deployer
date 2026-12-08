@@ -1,0 +1,17 @@
+{
+  "plugin.vault-kv.name": "HashiCorp Vault KV",
+  "plugin.vault-kv.description": "Publish certificate material to a Vault KV v1 or KV v2 engine.",
+  "plugin.vault-kv.access.serverUrl.label": "Server URL",
+  "plugin.vault-kv.access.token.label": "Vault token",
+  "plugin.vault-kv.access.namespace.label": "Namespace",
+  "plugin.vault-kv.access.allowInsecureConnections.label": "Skip TLS certificate verification",
+  "plugin.vault-kv.deploy.mount.label": "KV mount path",
+  "plugin.vault-kv.deploy.kvVersion.label": "KV engine version",
+  "plugin.vault-kv.deploy.kvVersion.1": "Version 1",
+  "plugin.vault-kv.deploy.kvVersion.2": "Version 2",
+  "plugin.vault-kv.deploy.prefix.label": "Key prefix",
+  "plugin.vault-kv.deploy.domain.label": "Certificate domain override",
+  "plugin.vault-kv.deploy.fabioMode.label": "Use Fabio layout",
+  "plugin.vault-kv.deploy.renewToken.label": "Renew the token before writing",
+  "plugin.vault-kv.deploy.legacyChain.label": "Also write the legacy chain.pem key"
+}

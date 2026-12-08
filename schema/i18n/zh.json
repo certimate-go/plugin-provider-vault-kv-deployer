@@ -1,0 +1,17 @@
+{
+  "plugin.vault-kv.name": "HashiCorp Vault KV",
+  "plugin.vault-kv.description": "将证书写入 Vault KV v1 或 KV v2 密钥引擎。",
+  "plugin.vault-kv.access.serverUrl.label": "服务器 URL",
+  "plugin.vault-kv.access.token.label": "Vault 令牌",
+  "plugin.vault-kv.access.namespace.label": "命名空间",
+  "plugin.vault-kv.access.allowInsecureConnections.label": "跳过 TLS 证书校验",
+  "plugin.vault-kv.deploy.mount.label": "KV 挂载路径",
+  "plugin.vault-kv.deploy.kvVersion.label": "KV 引擎版本",
+  "plugin.vault-kv.deploy.kvVersion.1": "版本 1",
+  "plugin.vault-kv.deploy.kvVersion.2": "版本 2",
+  "plugin.vault-kv.deploy.prefix.label": "键名前缀",
+  "plugin.vault-kv.deploy.domain.label": "证书域名（可选）",
+  "plugin.vault-kv.deploy.fabioMode.label": "使用 Fabio 布局",
+  "plugin.vault-kv.deploy.renewToken.label": "写入前续订令牌",
+  "plugin.vault-kv.deploy.legacyChain.label": "同时写入旧版 chain.pem 键"
+}

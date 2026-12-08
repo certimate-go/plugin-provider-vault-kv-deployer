@@ -1,0 +1,16 @@
+{
+  "provider_type": "vault-kv",
+  "access_provider_type": "vault-kv",
+  "capability": "deploy",
+  "category": "other",
+  "display_name_key": "plugin.vault-kv.name",
+  "description": "Publish certificate material to a Vault KV v1 or KV v2 engine.",
+  "icon": "logo.svg",
+  "binary": "vault-kv.exe",
+  "usages": [
+    "hosting"
+  ],
+  "priority": 100,
+  "protocol_version": 4,
+  "version": "0.1.0"
+}
